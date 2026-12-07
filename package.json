@@ -1,0 +1,16 @@
+{
+  "name": "cricket-nrr",
+  "version": "1.0.0",
+  "description": "Cricket net run rate (NRR) as tournament tables compute it: overs.balls, the bowled-out rule, no-result matches. No dependencies.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "files": ["src"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["cricket", "net-run-rate", "nrr", "points-table", "t20", "odi", "grok"],
+  "homepage": "https://cricketprediction.com/tools/net-run-rate-calculator",
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
